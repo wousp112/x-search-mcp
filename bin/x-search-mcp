@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+# Zero-install launcher: runs the single-file server next to this script.
+DIR="$(cd "$(dirname "$0")/.." && pwd)"
+exec python3 "$DIR/x_search_mcp.py" "$@"

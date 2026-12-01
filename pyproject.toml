@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "x-search-mcp"
+version = "0.1.0"
+description = "Standalone stdio MCP server for xAI X Search: Grok reads X posts and answers with citations, with standard / 4-agent / 16-agent depth."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "wousp112" }]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["mcp", "model-context-protocol", "xai", "grok", "x", "twitter", "search"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/wousp112/x-search-mcp"
+
+[project.scripts]
+x-search-mcp = "x_search_mcp:main"
+
+[tool.setuptools]
+py-modules = ["x_search_mcp"]
